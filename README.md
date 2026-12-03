@@ -11,5 +11,4 @@
 >
 >I'm now preparing for the **eJPT** (Junior Penetration Tester) in order to confirm what I have learned during several years.
 >
->To follow my coding projects or some of my write-ups for CTFs I do, I invite you to visit my technical GitHub page. :
-># https://github.com/P9xy
+>To follow my coding projects or some of my write-ups for CTFs I do, I invite you to visit my technical GitHub page. : **https://github.com/P9xy**

@@ -1,4 +1,5 @@
 # Hi there! 👋
+`(version française)`
 
 ### `$whoami`
 

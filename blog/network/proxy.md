@@ -1,3 +1,5 @@
+## [Revenir à /](/)
+
 ### Proxy
 Littéralement signifie mandataire. C'est un appareil jouant le rôle d'intermédiaire dans un échange entre un client et un serveur ou de manière plus générale entre deux machines qui veulent communiquer. Un proxy est un intermédiaire qui reçoit une communication au nom d'un client ou d'un serveur, puis la relaie vers sa destination. Il peut ou non, inspecter et modifier le contenu des communications, mais ce n'est pas une obligation : un proxy TCP peut se contenter de relayer le trafic. Il y a parfois une confusion avec les gateways, une gateway (passerelle) est un système permettant de faire communiquer des réseaux ou systèmes différents. Dans un réseau IP, la default gateway est généralement le routeur auquel une machine transmet les paquets destinés à des réseaux extérieurs à son sous-réseau. 
 #### 1) transparent-proxy et proxy-firewall

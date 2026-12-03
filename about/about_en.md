@@ -1,5 +1,5 @@
 # Hi there! 👋
-`[version française](about_fr)`
+[version fr](about_fr)
 
 ### `$whoami`
 

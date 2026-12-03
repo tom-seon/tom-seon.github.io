@@ -14,8 +14,8 @@
 >To follow my coding projects or some of my write-ups for CTFs I do, I invite you to visit my technical GitHub page. : **https://github.com/P9xy**
 
 ### Links and contact :
-- Linkedin   : https://www.linkedin.com/in/t-seon
-- Root-Me    : https://www.root-me.org/OkkookkO
-- TryHackMe  : https://tryhackme.com/p/OkkookO
-- HacktheBox : https://profile.hackthebox.com/profile/019e6598-c6c2-7300-beca-5619b867cd80
-- GitHub     : https://github.com/P9xy
+- Linkedin   : `https://www.linkedin.com/in/t-seon`
+- Root-Me    : `https://www.root-me.org/OkkookkO`
+- TryHackMe  : `https://tryhackme.com/p/OkkookO`
+- HacktheBox : `https://profile.hackthebox.com/profile/019e6598-c6c2-7300-beca-5619b867cd80`
+- GitHub     : `https://github.com/P9xy`
